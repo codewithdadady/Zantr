@@ -1,0 +1,24 @@
+# Private source material and everything derived from it stays out of version control
+/archive/
+/data/
+/data-*/
+/handoff/
+/gpt-from-scratch/
+*.zip
+.env
+.env.*
+!.env.example
+
+# Regression cases containing excerpts from the private archive
+/tests/test_real_archive.py
+/tests/test_portfolio.py
+
+# Build and tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+node_modules/
+/web/dist/
+.DS_Store

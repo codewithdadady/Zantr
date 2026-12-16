@@ -1,0 +1,21 @@
+{"letters": [{"id": "1999-01-05",
+  "gist": "NASDAQ falls below its 50-day average; he is mostly in cash",
+  "market": [
+    {"s": [2], "say": "The NASDAQ fell sharply in the last hour to below its 50-day average, and leading stocks act badly.", "when": "now", "mood": "bearish", "signs": ["back under the 50-day average", "leaders acting badly"], "topics": ["Market leadership"]},
+    {"s": [3], "say": "He is mostly in cash and stays there until leaders hold a breakout for more than a day.", "when": "now", "stand": "mostly_cash", "exposure": "70% in cash", "cash": true, "if": "until the leaders can hold a breakout for more than one day", "topics": ["Breakout failures"]}],
+  "trades": [
+    {"s": [4, 5], "sym": "BWFX", "co": "Brightwater Fiber", "kind": "executed", "by": "model portfolio", "side": "long", "state": "closed", "result": "loss", "gain": "a small loss", "say": "The model portfolio bought it last Thursday and was stopped out for a small loss.",
+     "events": [{"t": "entry", "s": 4, "price": "$43 1/2", "date": "last Thursday"}, {"t": "stop_hit", "s": 4, "price": "$41"}],
+     "why": [{"q": "went_wrong", "a": "Volume dried up the day after the breakout.", "s": 5}], "setups": ["Breakout"]},
+    {"s": [6, 7], "sym": "CBLT", "co": "Cobalt Semiconductor", "kind": "executed", "by": "himself", "side": "long", "state": "open", "say": "He still holds his shares, bought in the mid 60's, and raised the stop.",
+     "events": [{"t": "entry", "s": 7, "price": "mid 60's"}, {"t": "stop_move", "s": 6, "price": "$88"}, {"t": "hold", "s": 7}],
+     "why": [{"q": "hold", "a": "He sees no reason to sell while it rides its 10-day average.", "s": 7}]},
+    {"s": [8, 9], "sym": "LKSM", "co": "Larkspur Medical", "kind": "watchlist", "side": "long", "say": "A stock to watch, with a buy point above a cup and handle if volume is heavy.",
+     "events": [{"t": "planned_entry", "s": 9, "price": "$56.25"}], "setups": ["Cup and handle"]}],
+  "groups": [{"s": [12], "name": "Drug stocks", "kind": "strength", "mood": "bullish", "say": "Drug stocks are the only group that shows strength."}],
+  "notes": [
+    {"s": [5], "area": "method", "kind": "failure_sign", "say": "Volume that dries up the day after a breakout is usually the first sign of trouble.", "topics": ["Volume", "Breakout"], "worth": "core"},
+    {"s": [7], "area": "method", "kind": "management", "say": "He holds a winner as long as it rides its 10-day average.", "topics": ["Moving averages", "Exits"], "himself": true, "worth": "useful"},
+    {"s": [10], "area": "psychology", "kind": "reflection", "say": "He lost half of a large gain by falling in love with a stock and wants to avoid that.", "topics": ["Learning from mistakes", "Emotional control"], "himself": true, "mistake": true, "worth": "core"},
+    {"s": [11], "area": "lesson", "kind": "rule", "say": "Do not buy more of a stock that trades below your purchase price.", "topics": ["Averaging down"], "worth": "core"}],
+  "claims": [{"s": [13], "say": "He states that his own account gained 212% in 1998.", "figures": "212%"}]}]}

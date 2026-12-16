@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "zantr",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": [
+        "run",
+        "zantr",
+        "serve"
+      ],
+      "port": 8420
+    },
+    {
+      "name": "zantr-test",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": [
+        "run",
+        "zantr",
+        "--workspace",
+        "fixture",
+        "serve"
+      ],
+      "port": 8421
+    }
+  ]
+}
